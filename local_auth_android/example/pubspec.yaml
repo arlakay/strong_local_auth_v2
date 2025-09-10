@@ -1,0 +1,24 @@
+name: local_auth_android_example
+description: Demonstrates how to use the local_auth_android plugin.
+publish_to: none
+
+environment:
+  sdk: ^3.7.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  local_auth_android:
+    path: ../
+  local_auth_platform_interface: 
+    path: ../../local_auth_platform_interface
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
