@@ -19,8 +19,6 @@ flutter:
         default_package: local_auth_darwin
       macos:
         default_package: local_auth_darwin
-      windows:
-        default_package: local_auth_windows
 
 dependencies:
   flutter:
